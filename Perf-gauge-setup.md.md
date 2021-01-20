@@ -54,12 +54,12 @@ Please note that we do not benchmark `https` as we're benchmarking TCP proxies, 
 
 The data is sent to Prometheus every minute (latency in `µs` is on the left, the rate is on the right):
 
-![](./prom/baseline-nginx-stable-p50-99.png)
+![](https://raw.githubusercontent.com/xnuter/perf-gauge/main/examples/prom/baseline-nginx-stable-p50-99.png)
 
 As you can see the latency variance is quite small for regular percentiles (`p50`, `p90`, `p99`).
 However, it's quite stable even for tail latencies:
 
-![](./prom/baseline-nginx-stable-tail.png)
+![](https://raw.githubusercontent.com/xnuter/perf-gauge/main/examples/prom/baseline-nginx-stable-tail.png)
 
 ### Max TPS
 
