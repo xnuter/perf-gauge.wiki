@@ -1,1 +1,1 @@
-* [Benchmarking TCP Proxies](https://github.com/xnuter/perf-gauge/wiki/Benchmarking-TCP-Proxies-written-in-different-languages:-C,-C--,-Rust,-Golang,-Java,-Python)
+* [Benchmarking TCP Proxies](https://github.com/xnuter/perf-gauge/wiki/Benchmarking-TCP-Proxies-written-in-different-languages:-C,-CPP,-Rust,-Golang,-Java,-Python)
