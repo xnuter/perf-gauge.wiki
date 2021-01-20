@@ -130,7 +130,7 @@ Please note that we disable logging for all configurations to minimize the numbe
   * [HAProxy - C](haproxy-config)
   * [draft-http-tunnel - C++](cpp-config)
   * [http-tunnel - Rust](rust-config)
-  * [tcp-roxy - Golang](golang-config)
+  * [tcp-proxy - Golang](golang-config)
   * [NetCrusher - Java](java-config)
   * [pproxy - Python](python-config)
 
