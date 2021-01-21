@@ -144,5 +144,5 @@ Okay, we finally got to benchmark results. All benchmark results are split into 
 Yep, Rust belongs to both worlds. 
 
 * [Moderate RPS](./Moderate-request-rate)
-* [Max RPS](./max-tps)
+* [Max RPS](./Maximum-rate)
 * [No keep-alive](./no-keepalive)
