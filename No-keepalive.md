@@ -1,6 +1,6 @@
 - [No keep-alive](#no-keep-alive)
     * [High-performance (C, C++, Rust)](#high-performance-c-c-rust)
-        + [Regular percentiles (p50,90,99)](#regular-percentiles-p50-90-99)
+        + [Regular percentiles (p50,90,99)](#regular-percentiles-p509099)
         + [Tail latency (p99.9 and p99.99)](#tail-latency-p999-and-p9999)
         + [Trimmed mean and standard deviation](#trimmed-mean-and-standard-deviation)
         + [CPU](#cpu)
