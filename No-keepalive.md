@@ -1,15 +1,15 @@
 - [No keep-alive](#no-keep-alive)
-    * [High-performance (C, C++, Rust)](#high-performance--c--c----rust-)
-        + [Regular percentiles (p50,90,99)](#regular-percentiles--p50-90-99-)
-        + [Tail latency (p99.9 and p99.99)](#tail-latency--p999-and-p9999-)
+    * [High-performance (C, C++, Rust)](#high-performance-c-c-rust)
+        + [Regular percentiles (p50,90,99)](#regular-percentiles-p50-90-99)
+        + [Tail latency (p99.9 and p99.99)](#tail-latency-p999-and-p9999)
         + [Trimmed mean and standard deviation](#trimmed-mean-and-standard-deviation)
         + [CPU](#cpu)
         + [Summary](#summary)
-    * [Memory-safe languages (Rust, Golang, Java, Python)](#memory-safe-languages--rust--golang--java--python-)
-        + [Regular percentiles (p50,90,99)](#regular-percentiles--p50-90-99--1)
-        + [Tail latency (p99.9 and p99.99)](#tail-latency--p999-and-p9999--1)
+    * [Memory-safe languages (Rust, Golang, Java, Python)](#memory-safe-languages-rust-golang-java-python)
+        + [Regular percentiles (p50,90,99)](#regular-percentiles-p509099-1)
+        + [Tail latency (p99.9 and p99.99)](#tail-latency-p999-and-p9999-1)
         + [Trimmed mean and standard deviation](#trimmed-mean-and-standard-deviation-1)
-        + [CPU and Memory consumption](#cpu-and-memory-consumption)
+        + [CPU](#cpu-1)
         + [Summary](#summary-1)
     * [Total summary](#total-summary)
     * [Conclusion](#conclusion)
@@ -86,7 +86,7 @@ Java's latency is much worse:
 
 ![](https://raw.githubusercontent.com/xnuter/perf-gauge/main/examples/prom/no-keepalive-rust-golang-java-python-mean.png)
 
-##### CPU and Memory consumption
+##### CPU
 
 Rust is the leanest of all. Please note that Java and Python are doing `~40%` of work compared to Rust/Golang,
 but Java consumes even more CPU:
