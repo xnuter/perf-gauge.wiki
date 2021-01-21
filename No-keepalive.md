@@ -14,8 +14,6 @@
     * [Total summary](#total-summary)
     * [Conclusion](#conclusion)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 ### No keep-alive
 
 This test benchmarks connection established and clean-up after it's no longer needed.
