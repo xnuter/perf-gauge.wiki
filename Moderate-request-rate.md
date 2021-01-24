@@ -44,7 +44,7 @@ All three are nearly identical, adding `~50µs` to the mean, and `~15µs` to sta
 We can see that CPU utilization for all C, C++, and Rust are close, however,
 C++ consumes slightly more than Rust, and Rust consumes slightly more than C.
 
-![](https://raw.githubusercontent.com/perf-gauge/main/examples/prom/baseline-c-cpp-rust-cpu.png)
+![](https://raw.githubusercontent.com/xnuter/perf-gauge/main/examples/prom/baseline-c-cpp-rust-cpu.png)
 
 Memory consumption is on par for C++ and Rust, but HAProxy consumes more memory.
 However, the difference is really negligible and on the order of 0.1% of the total memory.
