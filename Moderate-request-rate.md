@@ -53,7 +53,7 @@ However, the difference is really negligible and on the order of 0.1% of the tot
 
 ##### Summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev |
 |---|---|---|---|---|---|---|---|---|
 | Baseline  |  190 | 295 | 459 | 718 | 945 | 8,160 | 202 | 83 |
 | C (HAProxy) |  240 | 359 | 591 | 987 | 1,460 | 15,880 | 258 | 98 |
@@ -95,7 +95,7 @@ But the standard deviation is. Again, Java and Python are well behind both Rust 
 
 ##### Summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev |
 |---|---|---|---|---|---|---|---|---|
 | Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 12,310 | 265 | 97 |
 | Tcp-Proxy (Golang) | 259 | 387 | 1,510  | 4,910 | 7,970 | 16,160 | 304 | 350 |
@@ -104,7 +104,7 @@ But the standard deviation is. Again, Java and Python are well behind both Rust 
 
 #### Total summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev |
 |---|---|---|---|---|---|---|---|---|
 | Baseline  |  190 | 295 | 459 | 718 | 945 | 8,160 | 202 | 83 |
 | C (HAProxy) |  240 | 359 | 591 | 987 | 1,460 | 15,880 | 258 | 98 |
