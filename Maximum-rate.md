@@ -75,7 +75,7 @@ which is a feature-rich framework and is much more flexible and extendable.
 
 ##### Summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev | rps (k) |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev | rps (k) |
 |---|---|---|---|---|---|---|---|---|---|
 | Baseline  | 1.8  | 2.9 | 3.4 | 3.9 | 9.0 | 202.6 | 1.6 | 1.2 | 60.4 |
 | C (HAProxy) | 2.5  | 3.3 | 4.1 | 5.4 | 13.4 | 191.2 | 2.2 | 1.3 | 45.3 |
@@ -135,7 +135,7 @@ allow more power to stay idle.
 
 ##### Summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev | rps (k) |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev | rps (k) |
 |---|---|---|---|---|---|---|---|---|---|
 | Rust (http-tunnel) | 2.4  | 3.2  | 3.9 | 5.2 | 10.8 | 202.5 | 2.2 | 1.3 | 46 |
 | Tcp-Proxy (Golang) | 2.4 | 3.4 | 5.7  | 10.1 | 19.6 | 206.6 | 2.3 | 1.4 | 42.6 |
@@ -144,7 +144,7 @@ allow more power to stay idle.
 
 #### Total summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev | rps (k) |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev | rps (k) |
 |---|---|---|---|---|---|---|---|---|---|
 | Baseline  | 1.8  | 2.9 | 3.4 | 3.9 | 9.0 | 202.6 | 1.6 | 1.2 | 60.4 |
 | C (HAProxy) | 2.5  | 3.3 | 4.1 | 5.4 | 13.4 | 191.2 | 2.2 | 1.3 | 45.3 |
