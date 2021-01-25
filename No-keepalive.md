@@ -48,7 +48,7 @@ HAProxy is again better than both C++/Rust (which are roughly equal here):
 
 ##### Summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev |
 |---|---|---|---|---|---|---|---|---|
 | Baseline  | 597  | 882 | 1,230 | 1,620 | 2,140 | 6,260 | 621 | 205 |
 | C (HAProxy) | 878  | 1,180 | 1,510 | 2,000 | 2,670 | 8,490 | 901 | 217 |
@@ -93,7 +93,7 @@ but Java consumes even more CPU:
 
 ##### Summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev |
 |---|---|---|---|---|---|---|---|---|
 | Rust (http-tunnel) | 1,310  | 1,680 | 1,970 | 2,250 | 3,620 | 10,590 | 1,310 | 297 |
 | Tcp-Proxy (Golang) | 1,160  | 1,720 | 3,510  | 8,900 | 9,980 | 13,180 | 1,240 | 634 |
@@ -102,7 +102,7 @@ but Java consumes even more CPU:
 
 #### Total summary
 
-| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
+| | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99.9 | stddev |
 |---|---|---|---|---|---|---|---|---|
 | Baseline  | 597  | 882 | 1,230 | 1,620 | 2,140 | 6,260 | 621 | 205 |
 | C (HAProxy) | 878  | 1,180 | 1,510 | 2,000 | 2,670 | 8,490 | 901 | 217 |
