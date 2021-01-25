@@ -97,7 +97,7 @@ But the standard deviation is. Again, Java and Python are well behind both Rust 
 
 | | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
 |---|---|---|---|---|---|---|---|---|
-| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 12,310 | 265 | 97 |
+| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 17,410 | 265 | 97 |
 | Tcp-Proxy (Golang) | 259 | 387 | 1,510  | 4,910 | 7,970 | 16,160 | 304 | 350 |
 | NetCrusher (Java) | 287  | 665 | 1,700  | 8,200 | 35,100 | 44,800 | 377 | 718 |
 | pproxy (Python) | 485  | 949 | 2,240  | 4,690 | 6,740 | 16,630 | 585 | 398 |
