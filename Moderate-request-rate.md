@@ -55,10 +55,10 @@ However, the difference is really negligible and on the order of 0.1% of the tot
 
 | | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
 |---|---|---|---|---|---|---|---|---|
-| Baseline  |  190 | 295 | 459 | 718 | 945 | 14,700 | 202 | 83 |
+| Baseline  |  190 | 295 | 459 | 718 | 945 | 8,160 | 202 | 83 |
 | C (HAProxy) |  240 | 359 | 591 | 987 | 1,460 | 15,880 | 258 | 98 |
 | C++ (draft-http-tunnel) | 246  | 368 | 554 | 797 | 1,620 | 16,820 | 263 | 95 |
-| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 17,140 | 265 | 97 |
+| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 12,310 | 265 | 97 |
 
 #### Memory-safe languages (Rust, Golang, Java, Python)
 
@@ -97,7 +97,7 @@ But the standard deviation is. Again, Java and Python are well behind both Rust 
 
 | | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
 |---|---|---|---|---|---|---|---|---|
-| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 17,410 | 265 | 97 |
+| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 12,310 | 265 | 97 |
 | Tcp-Proxy (Golang) | 259 | 387 | 1,510  | 4,910 | 7,970 | 16,160 | 304 | 350 |
 | NetCrusher (Java) | 287  | 665 | 1,700  | 8,200 | 35,100 | 44,800 | 377 | 718 |
 | pproxy (Python) | 485  | 949 | 2,240  | 4,690 | 6,740 | 16,630 | 585 | 398 |
@@ -106,10 +106,10 @@ But the standard deviation is. Again, Java and Python are well behind both Rust 
 
 | | p50  | p90  | p99 |  p99.9 |  p99.99 | max | tm99 | stddev |
 |---|---|---|---|---|---|---|---|---|
-| Baseline  |  190 | 295 | 459 | 718 | 945 | 14,700 | 202 | 83 |
+| Baseline  |  190 | 295 | 459 | 718 | 945 | 8,160 | 202 | 83 |
 | C (HAProxy) |  240 | 359 | 591 | 987 | 1,460 | 15,880 | 258 | 98 |
 | C++ (draft-http-tunnel) | 246  | 368 | 554 | 797 | 1,620 | 16,820 | 263 | 95 |
-| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 17,140 | 265 | 97 |
+| Rust (http-tunnel) | 245  | 366 | 594 | 1,020 | 1,380 | 12,310 | 265 | 97 |
 | Tcp-Proxy (Golang) | 259 | 387 | 1,510  | 4,910 | 7,970 | 16,160 | 304 | 350 |
 | NetCrusher (Java) | 287  | 665 | 1,700  | 8,200 | 35,100 | 44,800 | 377 | 718 |
 | pproxy (Python) | 485  | 949 | 2,240  | 4,690 | 6,740 | 16,630 | 585 | 398 |
