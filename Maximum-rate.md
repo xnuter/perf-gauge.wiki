@@ -2,7 +2,7 @@
     * [High-performance (C, C++, Rust)](#high-performance-c-c-rust)
         + [Maximum rate achieved](#maximum-rate-achieved)
         + [Regular percentiles (p50,90,99)](#regular-percentiles-p509099)
-        + [utlier latency (p99.9 and p99.99)](#outlier-latency-p999-and-p9999)
+        + [Outlier latency (p99.9 and p99.99)](#outlier-latency-p999-and-p9999)
         + [Trimmed mean and standard deviation](#trimmed-mean-and-standard-deviation)
         + [CPU consumption](#cpu-consumption)
         + [Summary](#summary)
